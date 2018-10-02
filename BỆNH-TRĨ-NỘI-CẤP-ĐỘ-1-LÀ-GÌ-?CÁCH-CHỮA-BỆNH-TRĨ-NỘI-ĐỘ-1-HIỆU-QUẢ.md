@@ -54,7 +54,7 @@ Ngăn ngừa được nguy cơ bệnh quay trở lại. Tiểu phẫu không là
 Phương pháp này thích hợp cho tất cả những đối tượng khác nhau từ trẻ tới già, Thích hợp cho tất cả các đối tượng ở mọi lứa tuổi khác nhau từ già tới trẻ.
 NHỮNG LƯU Ý TRONG QUÁ TRÌNH ĐIỀU TRỊ TRĨ NỘI ĐỘ 1
 
-
+[Cách chữa trị ngoại độ 2](https://phongkhamdaidong.vn/cach-dieu-tri-benh-tri-ngoai-do-2-nhu-the-nao-263.html)
 
 Trong quá trình điều trị bệnh trĩ nội độ 1, để đạt được hiệu quả nhanh chóng, bạn cần thực hiện những điều sau:
 
